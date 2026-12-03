@@ -1,4 +1,4 @@
-# Modelo booleano sobre la colección Cranfield
+# Implementación de un modelo booleano para la búsqueda sobre la colección Cranfield
 
 Notebook: `02cranfield-boolean.ipynb`
 
