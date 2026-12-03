@@ -1,4 +1,4 @@
-# Lab 2 · Modelo booleano sobre la colección Cranfield
+# Modelo booleano sobre la colección Cranfield
 
 Notebook: `02cranfield-boolean.ipynb`
 
